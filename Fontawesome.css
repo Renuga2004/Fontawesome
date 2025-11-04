@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    background-color: gray;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main>section{
+    background-color: white;
+    width: 30%;
+    border-radius: 5px;
+    padding: 20px;
+}
+#smile > h4{
+text-align: center;
+color: #ffd43a;
+}
+#smile > .fa-face-smile{
+    color: #ffd43a;
+    font-size: 35px;
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin-top: 20px;
+    
+}
+#smile > h2{
+    color: #5a676f;
+    text-align: center;
+    margin-top: 20px;
+}
+#smile > p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#info > .logo{
+position: relative;
+margin-bottom: 25px;
+}
+#info > .logo > input{
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #666e84;
+    margin-top: 15px;
+    padding-left: 40px;
+}
+.fa-envelope{
+    position: absolute;
+    top: 60%;
+    left: 5%;
+    
+}
+.fa-lock{
+    position: absolute;
+    top: 60%;
+    left: 5%;
+    
+}
+.btn>button{
+    color: #23303d;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 0px #17324e;
+    border: 2px solid #1b324d;
+    background-color: #ffd43a;
+    margin-top: 10px;
+}
+.btn{
+    position: relative;
+}
+.fa-right-to-bracket{
+    position: absolute;
+    top: 47%;
+    left: 60%;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+
+
+
